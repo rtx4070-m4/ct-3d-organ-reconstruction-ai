@@ -1,0 +1,10 @@
+{
+  "name": "ct-viewer",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vite"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}

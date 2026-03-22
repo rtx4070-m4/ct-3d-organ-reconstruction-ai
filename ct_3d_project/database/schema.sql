@@ -1,0 +1,5 @@
+
+CREATE TABLE scans (
+ id SERIAL PRIMARY KEY,
+ name TEXT
+);

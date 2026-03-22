@@ -1,0 +1,11 @@
+
+name: CI
+on: [push]
+jobs:
+ build:
+  runs-on: ubuntu-latest
+  steps:
+   - uses: actions/checkout@v2
+   - name: Install Python
+     uses: actions/setup-python@v2
+   - run: pip install -r python-core/requirements.txt
