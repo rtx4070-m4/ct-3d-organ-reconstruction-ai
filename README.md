@@ -196,7 +196,7 @@ This project demonstrates:
 ## 🧑‍💻 Author
 
 **Tanuj Chaudhary**
-B.Tech Student | AI + Healthcare + Systems
+
 
 ---
 
